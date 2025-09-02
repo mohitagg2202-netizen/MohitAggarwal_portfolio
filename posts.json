@@ -1,0 +1,51 @@
+{
+  "verticals": [
+    "Sell-Side",
+    "Buy-Side",
+    "Real Estate",
+    "Consulting"
+  ],
+  "posts": [
+    {
+      "id": "tsla-2025-initiation",
+      "vertical": "Sell-Side",
+      "ticker": "TSLA",
+      "title": "Tesla (TSLA) \u2014 Initiation: Underweight, $294 Target",
+      "date": "2025-09-02",
+      "summary": "Coverage initiation: margin pressure, heavy CapEx, optionality overhyped near term. Full model and deck attached.",
+      "tags": [
+        "EVs",
+        "Energy Storage",
+        "DCF",
+        "FSD",
+        "Robotaxi"
+      ],
+      "cover_image": "assets/placeholder.svg",
+      "files": [
+        {
+          "label": "Analyst Deck (PPTX)",
+          "path": "files/tesla_deck.pptx"
+        },
+        {
+          "label": "3\u2011Statement Model (XLSX)",
+          "path": "files/tesla_model.xlsx"
+        },
+        {
+          "label": "Equity Research Note (PDF)",
+          "path": "files/tesla_onepager.pdf"
+        }
+      ],
+      "embeds": [
+        {
+          "label": "Deck Viewer (Office Web)",
+          "url": "https://view.officeapps.live.com/op/embed.aspx?src=REPLACE_WITH_PUBLIC_PPTX_URL"
+        },
+        {
+          "label": "Model (Google Sheets)",
+          "url": "https://docs.google.com/spreadsheets/d/REPLACE_WITH_SHEET_ID/preview"
+        }
+      ],
+      "body_html": "<h2>Investment Thesis</h2>\n<ul>\n  <li>Automotive growth plateau; margins pressured by pricing and competition.</li>\n  <li>Energy storage upside (Megapack) supports growth but remains a minority of revenue.</li>\n  <li>Autonomy optionality (Robotaxi) is high risk/high reward; limited near\u2011term P&amp;L impact.</li>\n</ul>\n<h3>Valuation Snapshot</h3>\n<ul>\n  <li>DCF base case: equity value \u2248 $940B, or $294/share.</li>\n  <li>Key inputs: ~6% revenue CAGR (2026\u20132028), 19% LT op margin, CapEx 10\u201312% of revenue, WACC ~12.7%.</li>\n  <li>Sensitivity (illustrative): WACC 8\u201310% vs g 2\u20134% \u2192 ~$270\u2013$420 per share range.</li>\n</ul>\n<h3>Rating &amp; Target</h3>\n<p><strong>Underweight</strong>; Target Price <strong>$294</strong> (vs current ~$328 at time of write\u2011up).</p>\n<h3>Risks</h3>\n<ul>\n  <li>Upside: faster FSD adoption; successful Robotaxi rollout; battery breakthroughs.</li>\n  <li>Downside: EV demand slows; regulatory headwinds; execution risk (factory ramps/next\u2011gen platform).</li>\n</ul>\n<p class=\"notice\">This post is for educational purposes only and is not investment advice.</p>"
+    }
+  ]
+}
